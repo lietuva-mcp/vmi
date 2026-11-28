@@ -1,0 +1,124 @@
+{
+  "_data": [
+    {
+      "pavadinimas": "JONIŠKIO RAJONO BARIŪNŲ ŽEMĖS ŪKIO BENDROVĖ",
+      "ireg_data": "1996-12-15",
+      "isreg_data": null,
+      "tipo_aprasymas": "Žemės mokesčio mokėtojai",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "575625113",
+      "pvm_iregistruota": "1994-08-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "015000",
+        "pavadinimas_lt": "Mišrusis žemės ūkis"
+      },
+      "veiklos_pradzia": "2011-05-04",
+      "veiklos_pabaiga": "2024-08-07",
+      "veikla_anuliuota": null,
+      "pagrindine": 0,
+      "grup_aprasymas": "Taikoma speciali PVM apmokestinamojo momento nustatymo tvarka",
+      "grupe_nuo": "2003-05-01",
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "JONIŠKIO RAJONO BARIŪNŲ ŽEMĖS ŪKIO BENDROVĖ",
+      "ireg_data": "1996-12-15",
+      "isreg_data": null,
+      "tipo_aprasymas": "Žemės mokesčio mokėtojai",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "575625113",
+      "pvm_iregistruota": "1994-08-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "105100",
+        "pavadinimas_lt": "Pieninių veikla ir sūrių gamyba"
+      },
+      "veiklos_pradzia": "2008-01-01",
+      "veiklos_pabaiga": "2024-08-07",
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": "Taikoma speciali PVM apmokestinamojo momento nustatymo tvarka",
+      "grupe_nuo": "2003-05-01",
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "JONIŠKIO RAJONO BARIŪNŲ ŽEMĖS ŪKIO BENDROVĖ",
+      "ireg_data": "1996-12-15",
+      "isreg_data": null,
+      "tipo_aprasymas": "Žemės mokesčio mokėtojai",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "575625113",
+      "pvm_iregistruota": "1994-08-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "015000",
+        "pavadinimas_lt": "Mišrusis žemės ūkis"
+      },
+      "veiklos_pradzia": "2025-01-01",
+      "veiklos_pabaiga": null,
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": "Taikoma speciali PVM apmokestinamojo momento nustatymo tvarka",
+      "grupe_nuo": "2003-05-01",
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "JONIŠKIO RAJONO BARIŪNŲ ŽEMĖS ŪKIO BENDROVĖ",
+      "ireg_data": "1996-12-15",
+      "isreg_data": null,
+      "tipo_aprasymas": "Žemės mokesčio mokėtojai",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "575625113",
+      "pvm_iregistruota": "1994-08-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "014100",
+        "pavadinimas_lt": "Pieninių galvijų auginimas"
+      },
+      "veiklos_pradzia": "2014-10-06",
+      "veiklos_pabaiga": "2024-08-08",
+      "veikla_anuliuota": null,
+      "pagrindine": 0,
+      "grup_aprasymas": "Taikoma speciali PVM apmokestinamojo momento nustatymo tvarka",
+      "grupe_nuo": "2003-05-01",
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "JONIŠKIO RAJONO BARIŪNŲ ŽEMĖS ŪKIO BENDROVĖ",
+      "ireg_data": "1996-12-15",
+      "isreg_data": null,
+      "tipo_aprasymas": "Žemės mokesčio mokėtojai",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "575625113",
+      "pvm_iregistruota": "1994-08-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "015000",
+        "pavadinimas_lt": "Mišrusis žemės ūkis"
+      },
+      "veiklos_pradzia": "2024-08-08",
+      "veiklos_pabaiga": "2024-12-31",
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": "Taikoma speciali PVM apmokestinamojo momento nustatymo tvarka",
+      "grupe_nuo": "2003-05-01",
+      "grupe_iki": null,
+      "grupe_anul": null
+    }
+  ]
+}

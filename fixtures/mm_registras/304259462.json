@@ -1,0 +1,49 @@
+{
+  "_data": [
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "ireg_data": "2016-05-20",
+      "isreg_data": null,
+      "tipo_aprasymas": "Uždarosios akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "100010180416",
+      "pvm_iregistruota": "2016-05-27",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "561000",
+        "pavadinimas_lt": "Restoranų ir pagaminto valgio teikimo veikla"
+      },
+      "veiklos_pradzia": "2016-05-24",
+      "veiklos_pabaiga": "2024-12-31",
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "ireg_data": "2016-05-20",
+      "isreg_data": null,
+      "tipo_aprasymas": "Uždarosios akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "100010180416",
+      "pvm_iregistruota": "2016-05-27",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": null,
+      "veiklos_pradzia": "2025-01-01",
+      "veiklos_pabaiga": null,
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    }
+  ]
+}

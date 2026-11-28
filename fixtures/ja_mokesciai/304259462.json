@@ -1,0 +1,40 @@
+{
+  "_data": [
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "metai": 2022,
+      "menuo": 12,
+      "suma": 31411.63
+    },
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "metai": 2023,
+      "menuo": 12,
+      "suma": 18246.07
+    },
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "metai": 2021,
+      "menuo": 12,
+      "suma": 9690.33
+    },
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "metai": 2024,
+      "menuo": 12,
+      "suma": 36920.4
+    },
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "metai": 2025,
+      "menuo": 12,
+      "suma": 49885.09
+    },
+    {
+      "pavadinimas": "UAB \"Smagus šurmulys\"",
+      "metai": 2026,
+      "menuo": 10,
+      "suma": 42341.75
+    }
+  ]
+}

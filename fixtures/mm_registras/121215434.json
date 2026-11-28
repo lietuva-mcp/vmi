@@ -1,0 +1,148 @@
+{
+  "_data": [
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "ireg_data": "1998-10-06",
+      "isreg_data": null,
+      "tipo_aprasymas": "Akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "212154314",
+      "pvm_iregistruota": "1994-05-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "631100",
+        "pavadinimas_lt": "Duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusi veikla"
+      },
+      "veiklos_pradzia": "2019-05-22",
+      "veiklos_pabaiga": "2024-12-31",
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "ireg_data": "1998-10-06",
+      "isreg_data": null,
+      "tipo_aprasymas": "Akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "212154314",
+      "pvm_iregistruota": "1994-05-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "631000",
+        "pavadinimas_lt": "Duomenų apdorojimo, interneto serverių paslaugų (prieglobos) ir susijusi veikla; interneto vartų paslaugų veikla"
+      },
+      "veiklos_pradzia": "2025-01-01",
+      "veiklos_pabaiga": null,
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "ireg_data": "1998-10-06",
+      "isreg_data": null,
+      "tipo_aprasymas": "Akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "212154314",
+      "pvm_iregistruota": "1994-05-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "612000",
+        "pavadinimas_lt": "Belaidžio ryšio paslaugų veikla"
+      },
+      "veiklos_pradzia": "2015-04-08",
+      "veiklos_pabaiga": "2024-12-31",
+      "veikla_anuliuota": null,
+      "pagrindine": 0,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "ireg_data": "1998-10-06",
+      "isreg_data": null,
+      "tipo_aprasymas": "Akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "212154314",
+      "pvm_iregistruota": "1994-05-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "432100",
+        "pavadinimas_lt": "Elektros sistemų įrengimas"
+      },
+      "veiklos_pradzia": "2015-04-08",
+      "veiklos_pabaiga": "2019-05-21",
+      "veikla_anuliuota": null,
+      "pagrindine": 1,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "ireg_data": "1998-10-06",
+      "isreg_data": null,
+      "tipo_aprasymas": "Akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "212154314",
+      "pvm_iregistruota": "1994-05-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "611000",
+        "pavadinimas_lt": "Laidinio ryšio paslaugų veikla"
+      },
+      "veiklos_pradzia": "2025-01-01",
+      "veiklos_pabaiga": null,
+      "veikla_anuliuota": null,
+      "pagrindine": 0,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "ireg_data": "1998-10-06",
+      "isreg_data": null,
+      "tipo_aprasymas": "Akcinės bendrovės",
+      "tipas_iki": null,
+      "anul_tipas": null,
+      "pvm_kodas_pref": "LT",
+      "pvm_kodas": "212154314",
+      "pvm_iregistruota": "1994-05-01",
+      "pvm_isregistruota": null,
+      "ekonomine_veikla": {
+        "kodas": "611000",
+        "pavadinimas_lt": "Laidinio ryšio paslaugų veikla"
+      },
+      "veiklos_pradzia": "2015-04-08",
+      "veiklos_pabaiga": "2024-12-31",
+      "veikla_anuliuota": null,
+      "pagrindine": 0,
+      "grup_aprasymas": null,
+      "grupe_nuo": null,
+      "grupe_iki": null,
+      "grupe_anul": null
+    }
+  ]
+}

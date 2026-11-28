@@ -1,0 +1,40 @@
+{
+  "_data": [
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "metai": 2022,
+      "menuo": 12,
+      "suma": 67228122.31
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "metai": 2023,
+      "menuo": 12,
+      "suma": 84668488.27
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "metai": 2021,
+      "menuo": 12,
+      "suma": 66955543.58
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "metai": 2024,
+      "menuo": 12,
+      "suma": 91034271.52
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "metai": 2025,
+      "menuo": 12,
+      "suma": 103667660.49
+    },
+    {
+      "pavadinimas": "Telia Lietuva, AB",
+      "metai": 2026,
+      "menuo": 10,
+      "suma": 94214248.09
+    }
+  ]
+}
