@@ -49,5 +49,17 @@
     "mcp",
     "model-context-protocol",
     "claude"
-  ]
+  ],
+  "lietuva": {
+    "domain": "vmi.lt",
+    "title": "VMI",
+    "kind": "Mokesčių mokėtojų duomenys",
+    "summary": "A company's taxpayer record, tax arrears and taxes paid, by its code.",
+    "description": "The State Tax Inspectorate's open data on a company: its taxpayer register entry (VAT code, activities), its current tax arrears, and the taxes it paid each year.",
+    "tags": [
+      "open data",
+      "tax"
+    ],
+    "dataLicence": "VMI open data, CC BY 4.0"
+  }
 }
