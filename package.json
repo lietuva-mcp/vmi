@@ -1,6 +1,6 @@
 {
   "name": "@lietuva-mcp/vmi",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Lithuania's State Tax Inspectorate (VMI) open data for Claude and any MCP client: one company's taxpayer-register entry, current tax arrears and taxes paid per year, by its code. Zero dependencies.",
   "type": "module",
   "imports": {
