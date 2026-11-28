@@ -1,16 +1,30 @@
 import { NoEntityError } from '#errors/no-entity-error'
-import { ARREARS_SOURCE, arrearsOf, type Owed } from '#vmi/arrears'
-import { type Entry, REGISTER_SOURCE, registerOf } from '#vmi/register'
+import type { Source } from '#markdown'
+import { arrearsOf, type Owed } from '#vmi/arrears'
+import { type Entry, registerOf } from '#vmi/register'
 import type { Spinta } from '#vmi/spinta'
-import { TAXES_SOURCE, taxesOf, type Year } from '#vmi/taxes'
+import { taxesOf, type Year } from '#vmi/taxes'
 
-/** One entity in VMI's open data, each part beside the dataset and licence it comes from. */
+/** The attribution CC BY 4.0 asks of an answer: each dataset it reads, in the order its parts are answered. */
+export const SOURCE: Source = {
+  name:
+    'Valstybinė mokesčių inspekcija, Mokesčių mokėtojų registras (open data, data.gov.lt/datasets/607), ' +
+    'Juridinių asmenų mokestinė nepriemoka (open data, data.gov.lt/datasets/1202) and Juridinių asmenų ' +
+    'sumokėti mokesčiai (open data, data.gov.lt/datasets/673); activity names: Valstybės duomenų agentūra, ' +
+    'EVRK 2 red. (open data, data.gov.lt/datasets/1927)',
+  licence: 'CC BY 4.0',
+}
+
+/** One entity in VMI's open data, a part from each of its datasets. */
 export type Company = {
   code: string
   name: string
-  taxpayer_register: { entry: Entry | null; source: string }
-  tax_arrears: { owed: Owed | null; source: string }
-  taxes_paid: { years: Year[]; source: string }
+  /** Its taxpayer-register entry, null where the register no longer holds it. */
+  entry: Entry | null
+  /** What VMI lists it as owing, null where VMI lists none. */
+  owed: Owed | null
+  /** The taxes it paid each year, newest first. */
+  years: Year[]
 }
 
 /**
@@ -28,8 +42,8 @@ export async function companyOf(api: Spinta, code: string, signal: AbortSignal):
   return {
     code,
     name: registered.name || arrears.name || paid.name,
-    taxpayer_register: { entry: registered.entry, source: REGISTER_SOURCE },
-    tax_arrears: { owed: arrears.owed, source: ARREARS_SOURCE },
-    taxes_paid: { years: paid.years, source: TAXES_SOURCE },
+    entry: registered.entry,
+    owed: arrears.owed,
+    years: paid.years,
   }
 }

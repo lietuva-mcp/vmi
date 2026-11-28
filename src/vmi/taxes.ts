@@ -1,11 +1,6 @@
 import { amount, fieldsOf, text, whole } from '#vmi/fields'
 import type { Spinta } from '#vmi/spinta'
 
-/** The attribution CC BY 4.0 asks of the taxes' part of an answer. */
-export const TAXES_SOURCE =
-  'Valstybinė mokesčių inspekcija, Juridinių asmenų sumokėti mokesčiai (open data, ' +
-  'data.gov.lt/datasets/673, CC BY 4.0)'
-
 const MODEL = 'ja_mokesciai/Moketojas'
 
 const FIELDS = 'select(pavadinimas,metai,menuo,suma)'

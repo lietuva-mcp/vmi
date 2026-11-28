@@ -34,7 +34,7 @@ test('a server fault is asked once more and answered when it passes', async () =
     api.fault = fault
     const answer = await client.call('vmi_company', TELIA)
     assert.equal(answer.isError, false, `${fault}: ${answer.text}`)
-    assert.equal(answer.json.name, 'Telia Lietuva, AB')
+    assert.match(answer.text, /^## Telia Lietuva, AB \(121215434\)\n/)
     assert.equal(
       api.asked('mm_registras/MokesciuMoketojas'),
       2,

@@ -1,11 +1,6 @@
 import { amount, fieldsOf, lastBy, quoted, text } from '#vmi/fields'
 import type { Spinta } from '#vmi/spinta'
 
-/** The attribution CC BY 4.0 asks of the arrears' part of an answer. */
-export const ARREARS_SOURCE =
-  'Valstybinė mokesčių inspekcija, Juridinių asmenų mokestinė nepriemoka (open data, ' +
-  'data.gov.lt/datasets/1202, CC BY 4.0)'
-
 const MODEL = 'ja_nepriemokos/NepriemokosSuma'
 
 const FIELDS =

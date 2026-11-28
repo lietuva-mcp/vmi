@@ -16,8 +16,9 @@ Zero dependencies: Node's own `fetch`, and nothing else.
 | --- | --- |
 | `vmi_company` | One legal entity by its 9-digit code, in three parts: its entry in VMI's taxpayer register (taxpayer types, registration dates, VAT code and its dates, the economic activities it carries on with the main one marked, the taxpayer groups it belongs to); the tax arrears VMI lists it with (total, overdue, deferred, and the deferred part overdue, as of the day VMI last updated it, or none); and the taxes it paid into VMI's accounts each year. |
 
-Each part names the dataset it comes from and its licence. Types, activities and groups are in Lithuanian, as VMI
-writes them; amounts are in euros.
+The answer is Markdown: a heading with the entity's name and code, a `###` part each, and a last line naming the
+datasets it read and their licence. Types, activities and groups are in Lithuanian, as VMI writes them; amounts are in
+euros.
 
 What it does not do: find a company by its name (the Register of Legal Entities does, for example with
 [@lietuva-mcp/jar](https://github.com/lietuva-mcp/jar)'s `jar_search`), break taxes paid down by tax (VMI publishes one
@@ -70,10 +71,10 @@ Hosting it for other people? Set `LIETUVA_MCP_OPERATOR` to your name, such as `e
 
 | Part | Dataset | Licence |
 | --- | --- | --- |
-| `taxpayer_register` | [Mokesčių mokėtojų registre fiksuoti juridinių asmenų duomenys](https://data.gov.lt/datasets/607/) (`datasets/gov/vmi/mm_registras`), updated daily | CC BY 4.0 |
+| Taxpayer register | [Mokesčių mokėtojų registre fiksuoti juridinių asmenų duomenys](https://data.gov.lt/datasets/607/) (`datasets/gov/vmi/mm_registras`), updated daily | CC BY 4.0 |
 | activity names in it | [Ekonominės veiklos rūšių klasifikatorius (EVRK 2 red.)](https://data.gov.lt/datasets/1927/) (`datasets/gov/lsd/cl/evrk`), Valstybės duomenų agentūra | CC BY 4.0 |
-| `tax_arrears` | [Juridinių asmenų mokestinė nepriemoka](https://data.gov.lt/datasets/1202/) (`datasets/gov/vmi/ja_nepriemokos`), updated daily | CC BY 4.0 |
-| `taxes_paid` | [Juridinių asmenų sumokėti mokesčiai](https://data.gov.lt/datasets/673/) (`datasets/gov/vmi/ja_mokesciai`), updated monthly | CC BY 4.0 |
+| Tax arrears | [Juridinių asmenų mokestinė nepriemoka](https://data.gov.lt/datasets/1202/) (`datasets/gov/vmi/ja_nepriemokos`), updated daily | CC BY 4.0 |
+| Taxes paid | [Juridinių asmenų sumokėti mokesčiai](https://data.gov.lt/datasets/673/) (`datasets/gov/vmi/ja_mokesciai`), updated monthly | CC BY 4.0 |
 
 Where the licences come from: data.gov.lt answers scripts with 403, and the API itself publishes no licence, so they
 were read on 2026-11-28 from the EU's data portal, which harvests data.gov.lt's catalogue and lists each dataset's
@@ -81,22 +82,22 @@ licence there:
 [607](https://data.europa.eu/data/datasets/https-data-gov-lt-datasets-607-),
 [1202](https://data.europa.eu/data/datasets/https-data-gov-lt-datasets-1202-~~1),
 [673](https://data.europa.eu/data/datasets/https-data-gov-lt-datasets-673-),
-[1927](https://data.europa.eu/data/datasets/https-data-gov-lt-datasets-1927-~~1). Every part of an answer carries its
-attribution in a `source` field, such as `Valstybinė mokesčių inspekcija, Juridinių asmenų mokestinė nepriemoka (open
-data, data.gov.lt/datasets/1202, CC BY 4.0)`. Pass it on with what you use.
+[1927](https://data.europa.eu/data/datasets/https-data-gov-lt-datasets-1927-~~1). Every answer ends with its
+attribution, each dataset in the order of its parts: `_Source: Valstybinė mokesčių inspekcija, Mokesčių mokėtojų
+registras (open data, data.gov.lt/datasets/607), …, CC BY 4.0, read <date>._` Pass it on with what you use.
 
 What to know about it:
 
 - **Arrears are VMI's statistics, not a certificate of debt.** VMI says so in the dataset's description; enforcement
-  orders are left out. `as_of` is the day VMI last updated the entity's entry. An entity VMI does not list owes
-  nothing by this dataset, and `owed` is `null`.
+  orders are left out. "As of" is the day VMI last updated the entity's entry. An entity VMI does not list owes
+  nothing by this dataset, and its Tax arrears part says so.
 - **The taxpayer register drops entities long gone.** One deregistered years ago can be missing from it and still be
-  listed with arrears (3 of 8 sampled debtors, 2026-11-28); its `entry` is then `null`. A code that no dataset holds
-  is an error.
+  listed with arrears (3 of 8 sampled debtors, 2026-11-28); its Taxpayer register part then says the register no
+  longer holds it. A code that no dataset holds is an error.
 - **Some activities have no code.** Activities begun since 2025, when EVRK 2.1 came in, are often linked to no EVRK 2
-  class in the open data (about a third of current ones, 2026-11-28); they are answered with an empty code and name,
-  not left out.
-- **Taxes paid is one total a year.** The current year runs from January to `through_month`.
+  class in the open data (about a third of current ones, 2026-11-28); they are answered with — for their code and
+  name, not left out.
+- **Taxes paid is one total a year.** The current year runs from January to its through month.
 - **The API is slow at times.** Asked about a company for the first time, each dataset took from a fraction of a
   second to some fifteen seconds (2026-11-28), so one `vmi_company` can take half a minute. A request unanswered
   after twenty seconds is given up on and said to be.
