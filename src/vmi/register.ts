@@ -2,12 +2,6 @@ import { TooManyRowsError } from '#errors/too-many-rows-error'
 import { fieldsOf, flag, joined, lastBy, onceEach, text } from '#vmi/fields'
 import type { Spinta } from '#vmi/spinta'
 
-/** The attribution CC BY 4.0 asks of the register's part of an answer, the classifier naming its activities with it. */
-export const REGISTER_SOURCE =
-  'Valstybinė mokesčių inspekcija, Mokesčių mokėtojų registras (open data, data.gov.lt/datasets/607, ' +
-  'CC BY 4.0); activity names: Valstybės duomenų agentūra, EVRK 2 red. (open data, ' +
-  'data.gov.lt/datasets/1927, CC BY 4.0)'
-
 const MODEL = 'mm_registras/MokesciuMoketojas'
 
 /** The activity is a reference to the EVRK 2 classifier: its code and name are asked through it, in the same query. */

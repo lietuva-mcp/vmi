@@ -9,7 +9,7 @@ const INSTRUCTIONS =
   "Lithuania's State Tax Inspectorate (Valstybinė mokesčių inspekcija, VMI) open data on one legal entity, from " +
   "get.data.gov.lt: vmi_company reads, by the entity's code, its entry in VMI's taxpayer register, the tax " +
   'arrears VMI lists it with, and the taxes it paid per year. The data is CC BY 4.0: name Valstybinė mokesčių ' +
-  'inspekcija as its source, as every part of the answer does.'
+  'inspekcija as its source, as the last line of every answer does.'
 
 /** The server config describes, its one API client keeping the pace. */
 export function serverFor(config: Config): McpServer {
