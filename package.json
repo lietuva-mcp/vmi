@@ -1,7 +1,7 @@
 {
   "name": "@lietuva-mcp/vmi",
-  "version": "0.2.0",
-  "description": "Lithuania's State Tax Inspectorate (VMI) open data for Claude and any MCP client: one company's taxpayer-register entry, current tax arrears and taxes paid per year, by its code. Zero dependencies.",
+  "version": "0.3.0",
+  "description": "Lithuania's State Tax Inspectorate (VMI) for Claude and any MCP client: one company's taxpayer-register entry, tax arrears and taxes paid from open data, and, with the company's own EDS web-service account, its monthly GPM313, FR0608 and FR0600 uploaded for a person to confirm. Zero dependencies.",
   "type": "module",
   "imports": {
     "#*": "./src/*.ts"
@@ -45,6 +45,9 @@
     "vmi",
     "tax",
     "tax-arrears",
+    "eds",
+    "gpm313",
+    "vat",
     "open-data",
     "mcp",
     "model-context-protocol",
@@ -54,8 +57,8 @@
     "domain": "vmi.lt",
     "title": "VMI",
     "kind": "Mokesčių mokėtojų duomenys",
-    "summary": "A company's taxpayer record, tax arrears and taxes paid, by its code.",
-    "description": "The State Tax Inspectorate's open data on a company: its taxpayer register entry (VAT code, activities), its current tax arrears, and the taxes it paid each year.",
+    "summary": "A company's taxpayer record, tax arrears and taxes paid, and its own GPM313, FR0608 and FR0600 uploaded to EDS.",
+    "description": "The State Tax Inspectorate's open data on a company: its taxpayer register entry (VAT code, activities), its current tax arrears, and the taxes it paid each year; and, with the company's own EDS web-service account, the month's GPM313, FR0608 or FR0600 uploaded to EDS for a person to confirm, and the file's state.",
     "tags": [
       "open data",
       "tax"

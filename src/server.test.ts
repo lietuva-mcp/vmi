@@ -35,7 +35,7 @@ test('an operator name that could forge the user agent stops the server at start
   }
 })
 
-test('the one tool is listed read-only, under its own name', async () => {
+test('every tool is listed under its own name; only the uploads change anything', async () => {
   const { client } = await quick()
   const listed = await client.request('tools/list', {})
   type Listed = {
@@ -46,7 +46,13 @@ test('the one tool is listed read-only, under its own name', async () => {
   const tools = (listed.result as { tools: Listed[] }).tools
   assert.deepEqual(
     tools.map((t) => [t.name, t.inputSchema.required, t.annotations.readOnlyHint]),
-    [['vmi_company', ['code'], true]],
+    [
+      ['vmi_company', ['code'], true],
+      ['vmi_eds_upload_gpm313', ['year', 'month', 'name'], false],
+      ['vmi_eds_upload_fr0608', ['year', 'month', 'name'], false],
+      ['vmi_eds_upload_fr0600', ['year', 'month', 'name', 'vatCode', 'deductionPercent'], false],
+      ['vmi_eds_status', ['id'], true],
+    ],
   )
 })
 
