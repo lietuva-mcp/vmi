@@ -1,6 +1,7 @@
 {
   "name": "@lietuva-mcp/vmi",
-  "version": "0.2.0",
+  "version": "0.2.1",
+  "mcpName": "io.github.lietuva-mcp/vmi",
   "description": "Lithuania's State Tax Inspectorate (VMI) open data for Claude and any MCP client: one company's taxpayer-register entry, current tax arrears and taxes paid per year, by its code. Zero dependencies.",
   "type": "module",
   "imports": {
@@ -36,7 +37,7 @@
     "type": "git",
     "url": "git+https://github.com/lietuva-mcp/vmi.git"
   },
-  "homepage": "https://github.com/lietuva-mcp/vmi",
+  "homepage": "https://lietuva.dev/mcp/vmi",
   "bugs": {
     "url": "https://github.com/lietuva-mcp/vmi/issues"
   },
@@ -48,7 +49,10 @@
     "open-data",
     "mcp",
     "model-context-protocol",
-    "claude"
+    "claude",
+    "mcp-server",
+    "lietuva",
+    "ai-agents"
   ],
   "lietuva": {
     "domain": "vmi.lt",
