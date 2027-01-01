@@ -9,6 +9,8 @@ declaration in your EDS, ready for you to confirm.
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
+**Lietuviškai:** VMI atviri duomenys apie įmonę: mokesčių mokėtojo registro įrašas su PVM kodu ir veiklomis, dabartinė mokestinė nepriemoka ir kiekvienais metais sumokėti mokesčiai. Kaip įsidiegti: [lietuva.dev/lt/mcp/vmi](https://lietuva.dev/lt/mcp/vmi).
+
 ---
 
 ## What it can do

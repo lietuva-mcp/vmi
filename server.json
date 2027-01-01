@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lietuva-mcp/vmi",
+  "title": "VMI: Lithuanian taxpayers",
+  "description": "A Lithuanian company's VAT code, tax arrears and taxes paid per year, from VMI open data.",
+  "websiteUrl": "https://lietuva.dev/mcp/vmi",
+  "repository": {
+    "url": "https://github.com/lietuva-mcp/vmi",
+    "source": "github"
+  },
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@lietuva-mcp/vmi",
+      "version": "0.3.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "VMI_EDS_USER",
+          "description": "The company's own EDS web-service user, only for uploading a declaration",
+          "isRequired": false
+        },
+        {
+          "name": "VMI_EDS_PASSWORD",
+          "description": "Its password",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "VMI_EDS_COMPANY_CODE",
+          "description": "The company code the declarations are for",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
