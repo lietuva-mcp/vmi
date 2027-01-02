@@ -1,0 +1,143 @@
+{
+  "form": "GPM313",
+  "version": "01",
+  "formDefId": "{EB03E9EF-39B0-457F-8264-79E86F053009}",
+  "template": {
+    "url": "https://www.vmi.lt/evmi/formos (code GPM313, MXFD: GPM313_MXFD_15.zip, updated 2026-01-05)",
+    "sha256": "c0262981760cfc86dfb181f02dbb0414889863913a35fb997a9378b751de1f55",
+    "downloaded": "2026-11-29",
+    "createdOn": "2025-11-04"
+  },
+  "groups": [
+    {
+      "name": "Visa forma",
+      "pages": [
+        "GPM313"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "GPM313",
+      "fields": [
+        {
+          "name": "B_MM_ID",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": true,
+          "decimals": 0
+        },
+        {
+          "name": "B_MM_Pavadinimas",
+          "type": "Text",
+          "readOnly": false,
+          "required": true
+        },
+        {
+          "name": "B_ML_Metai",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": true,
+          "decimals": 0,
+          "list": [
+            "2021",
+            "2022",
+            "2023",
+            "2024",
+            "2025",
+            "2026"
+          ]
+        },
+        {
+          "name": "B_ML_Menuo",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": true,
+          "decimals": 0,
+          "list": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "name": "G5",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "G6",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "G7",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "G8",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "G9",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "G10",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "G11",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "G12",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 2
+        },
+        {
+          "name": "B_FormNr",
+          "type": "Text",
+          "readOnly": true,
+          "required": false
+        },
+        {
+          "name": "B_FormVerNr",
+          "type": "Text",
+          "readOnly": true,
+          "required": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "form": "FR0608",
+  "version": "03",
+  "formDefId": "{80A44ED9-A3F3-4D29-9F7A-CC8950308AA2}",
+  "template": {
+    "url": "https://www.vmi.lt/evmi/documents/20142/737112/FR0608%283%291763708928447.zip/34f2eb23-5f77-7e0b-63c1-260584256843",
+    "sha256": "365ea7decc7869932af28d5223230191867085b483d0d7d330fa1597658f4fc2",
+    "downloaded": "2026-11-29",
+    "createdOn": "2025-09-30"
+  },
+  "groups": [
+    {
+      "name": "Visa forma",
+      "pages": [
+        "FR0608"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "FR0608",
+      "fields": [
+        {
+          "name": "B_FormNr",
+          "type": "Text",
+          "readOnly": true,
+          "required": false
+        },
+        {
+          "name": "B_FormVerNr",
+          "type": "Text",
+          "readOnly": true,
+          "required": false
+        },
+        {
+          "name": "B_MM_Pavad",
+          "type": "Text",
+          "readOnly": false,
+          "required": false
+        },
+        {
+          "name": "B_MM_ID",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": true,
+          "decimals": 0
+        },
+        {
+          "name": "B_MM_Adresas",
+          "type": "Text",
+          "readOnly": true,
+          "required": false
+        },
+        {
+          "name": "B_MM_Epastas_Tel",
+          "type": "Text",
+          "readOnly": true,
+          "required": false
+        },
+        {
+          "name": "B_UzpildData",
+          "type": "Date",
+          "readOnly": true,
+          "required": false
+        },
+        {
+          "name": "B_ML_DataNuo",
+          "type": "Date",
+          "readOnly": false,
+          "required": true
+        },
+        {
+          "name": "B_ML_DataIki",
+          "type": "Date",
+          "readOnly": false,
+          "required": true
+        },
+        {
+          "name": "E8",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E12",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E8A",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E12A",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E9",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E13",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E10",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E14",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E22",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E23",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E11",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E15",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E16",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E17",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E18",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E19",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E20",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E24",
+          "type": "Decimal",
+          "readOnly": false,
+          "required": false,
+          "decimals": 0
+        },
+        {
+          "name": "E21",
+          "type": "Decimal",
+          "readOnly": true,
+          "required": false,
+          "decimals": 0
+        }
+      ]
+    }
+  ]
+}
